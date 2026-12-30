@@ -1,0 +1,7 @@
+Obra / Work: libro-a
+Versión / Version: borrador-3
+Autor / Author: Horacio Pérez Sánchez
+Creada, según el autor / Created, as stated by the author: 2026-12-30 09:43 +0100
+Registrada / Registered: 2026-12-30
+SHA-256 del PDF / of the PDF: 501ae2536ea8a22db822c74fc6fe11d656c82c639c284e74a7ab2e8d9a149b65
+SHA-256 del cifrado / of the encrypted file: 14906d4a527840976a545793d834950b004773840ca9fdb7246870e088dae27a
